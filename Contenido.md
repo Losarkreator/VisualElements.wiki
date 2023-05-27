@@ -1,8 +1,8 @@
 Este proyecto es un ejemplo de:
 
+# Varios elementos
 Gitignore
 
-# Varios elementos
 Listas
 
 Navegación entre pantallas
