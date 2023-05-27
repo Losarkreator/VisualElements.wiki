@@ -25,4 +25,10 @@ Iconos = SF Symbols
 Imagen web = AsyncImage
 
 
+# Formas
+RoundedRectangle, Rectangle, Ellipse, Capsule, Circle, Forma multiple
 
+# Colores
+Color seleccionable = Color(#colorLiteral(red: 1, green: 0.4666666667, blue: 0.1019607843, alpha: 1))
+
+Gradiente
