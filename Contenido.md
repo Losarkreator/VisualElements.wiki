@@ -11,6 +11,8 @@ Alerts
 
 SafariWebView
 
+Divider() y Spacer()
+
 
 # Tipos de texto:
   Fuente custom
